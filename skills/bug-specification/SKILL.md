@@ -3,7 +3,7 @@ name: bug-specification
 description: Turn a defect report into one reproducible, scoped, implementation-ready bug task with evidence, expected behavior, impact, and required regression tests. Use before fixing a bug or when triaging an unclear failure. Do not use to implement the fix, invent domain behavior, or label an unverified hypothesis as root cause.
 license: MIT
 metadata:
-  x-skill-version: 1.2.0
+  x-skill-version: 1.2.1
   x-owner: pablogarcor
   x-workflow-stage: bug-specification
   x-filesystem-access: workspace-write; bug task documents and sanitized evidence only
@@ -41,7 +41,7 @@ If expected behavior depends on business meaning or rules, locate the relevant d
    - a fix task, when behavior and reproduction are clear; or
    - an investigation task, when evidence is insufficient.
 7. Define the smallest scope and the required regression test at the boundary where the defect escaped.
-8. Write `docs/tasks/BUG-<CTX>-NNN-short-title.md` using `assets/bug-template.md`.
+8. Write `docs/tasks/BUG-{CTX}-NNN-short-title.md` using `assets/bug-template.md`.
 9. Mark `Ready` only when reproduction/verification is deterministic enough to execute; otherwise use `Blocked` or `Investigation`.
 
 ## Guardrails

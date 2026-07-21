@@ -3,7 +3,7 @@ name: repo-understanding
 description: Inspect a software repository and create or update a concise, evidence-based technical map of its structure, runtime paths, interfaces, data, tests, tooling, and operational commands. Use for onboarding, planning, or reducing repeated repository discovery. Do not use to redesign architecture, infer business truth from code, or implement changes.
 license: MIT
 metadata:
-  x-skill-version: 1.2.0
+  x-skill-version: 1.2.1
   x-owner: pablogarcor
   x-workflow-stage: repository-discovery
   x-filesystem-access: workspace-write; repository map documentation only

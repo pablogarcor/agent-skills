@@ -3,7 +3,7 @@ name: decision-record
 description: Create, review, accept, reject, or supersede durable Domain Decision Records and Architecture Decision Records. Use when a consequential business or technical choice has viable alternatives, broad impact, or long-lived consequences. Do not use for routine implementation details, temporary notes, or decisions already fixed by an accepted record.
 license: MIT
 metadata:
-  x-skill-version: 1.2.0
+  x-skill-version: 1.2.1
   x-owner: pablogarcor
   x-workflow-stage: decision-management
   x-filesystem-access: workspace-write; DD/ADR records and focused indexes only

@@ -1,4 +1,4 @@
-# TASK-<CTX>-NNN — Title
+# TASK-{CTX}-NNN — Title
 
 Status: Draft | Blocked | Ready
 Bounded context: ...

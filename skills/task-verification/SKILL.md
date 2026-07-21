@@ -3,7 +3,7 @@ name: task-verification
 description: Independently verify a completed software task by executing repository-defined checks and acceptance scenarios, then produce auditable pass, fail, or blocked evidence. Use after implementation or review and before merge or release. Do not use to implement features, redefine requirements, or substitute static review for execution.
 license: MIT
 metadata:
-  x-skill-version: 1.2.0
+  x-skill-version: 1.2.1
   x-owner: pablogarcor
   x-workflow-stage: verification
   x-filesystem-access: read-only for source; temporary build/test artifacts permitted

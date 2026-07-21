@@ -1,30 +1,30 @@
-# DD-NNN — <title>
+# DD-NNN — {title}
 
 Status: Proposed | Accepted | Rejected | Superseded | Deprecated
 Date: YYYY-MM-DD
-Bounded context: <name>
-Supersedes/Superseded by: <record or none>
+Bounded context: {name}
+Supersedes/Superseded by: {record or none}
 
 ## Context
 
-<business ambiguity, conflict, or need>
+{business ambiguity, conflict, or need}
 
 ## Decision
 
-<one precise business decision>
+{one precise business decision}
 
 ## Alternatives
 
-- <option and why not chosen>
+- {option and why not chosen}
 
 ## Consequences
 
-- <positive, negative, follow-up, compatibility>
+- {positive, negative, follow-up, compatibility}
 
 ## Sources
 
-- <stakeholder, document, code observation, evidence>
+- {stakeholder, document, code observation, evidence}
 
 ## Related
 
-- <rules, contexts, tasks, records>
+- {rules, contexts, tasks, records}

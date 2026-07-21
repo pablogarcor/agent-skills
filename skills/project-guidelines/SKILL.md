@@ -3,7 +3,7 @@ name: project-guidelines
 description: Create or update concise AGENTS.md guidance for coding agents from verified repository commands, conventions, architecture boundaries, testing rules, and safety constraints. Use when onboarding agents or standardizing repository-specific execution. Do not use to document the business domain, replace human README content, or invent project policies.
 license: MIT
 metadata:
-  x-skill-version: 1.2.0
+  x-skill-version: 1.2.1
   x-owner: pablogarcor
   x-workflow-stage: repository-guidance
   x-filesystem-access: workspace-write; AGENTS.md files only

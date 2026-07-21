@@ -6,7 +6,7 @@
     ],
     "license": "MIT",
     "metadata": {
-      "x-skill-version": "1.2.0",
+      "x-skill-version": "1.2.1",
       "x-owner": "pablogarcor",
       "x-workflow-stage": "bug-specification",
       "x-filesystem-access": "workspace-write; bug task documents and sanitized evidence only",
@@ -31,7 +31,7 @@
     ],
     "license": "MIT",
     "metadata": {
-      "x-skill-version": "1.2.0",
+      "x-skill-version": "1.2.1",
       "x-owner": "pablogarcor",
       "x-workflow-stage": "decision-management",
       "x-filesystem-access": "workspace-write; DD/ADR records and focused indexes only",
@@ -55,7 +55,7 @@
     ],
     "license": "MIT",
     "metadata": {
-      "x-skill-version": "1.2.0",
+      "x-skill-version": "1.2.1",
       "x-owner": "pablogarcor",
       "x-workflow-stage": "domain-discovery",
       "x-filesystem-access": "workspace-write; docs/domain and domain decision records only",
@@ -79,7 +79,7 @@
     ],
     "license": "MIT",
     "metadata": {
-      "x-skill-version": "1.2.0",
+      "x-skill-version": "1.2.1",
       "x-owner": "pablogarcor",
       "x-workflow-stage": "repository-guidance",
       "x-filesystem-access": "workspace-write; AGENTS.md files only",
@@ -102,7 +102,7 @@
     ],
     "license": "MIT",
     "metadata": {
-      "x-skill-version": "1.2.0",
+      "x-skill-version": "1.2.1",
       "x-owner": "pablogarcor",
       "x-workflow-stage": "repository-discovery",
       "x-filesystem-access": "workspace-write; repository map documentation only",
@@ -174,7 +174,7 @@
     ],
     "license": "MIT",
     "metadata": {
-      "x-skill-version": "1.0.0",
+      "x-skill-version": "1.0.1",
       "x-owner": "pablogarcor",
       "x-packs": "skill-development, complete",
       "x-workflow-stage": "skill-authoring",
@@ -246,7 +246,7 @@
     ],
     "license": "MIT",
     "metadata": {
-      "x-skill-version": "1.2.0",
+      "x-skill-version": "1.2.1",
       "x-owner": "pablogarcor",
       "x-workflow-stage": "review",
       "x-filesystem-access": "read-only; do not modify repository files",
@@ -270,7 +270,7 @@
     ],
     "license": "MIT",
     "metadata": {
-      "x-skill-version": "1.2.0",
+      "x-skill-version": "1.2.1",
       "x-owner": "pablogarcor",
       "x-workflow-stage": "task-specification",
       "x-filesystem-access": "workspace-write; task documents and proposed decision records only",
@@ -293,7 +293,7 @@
     ],
     "license": "MIT",
     "metadata": {
-      "x-skill-version": "1.2.0",
+      "x-skill-version": "1.2.1",
       "x-owner": "pablogarcor",
       "x-workflow-stage": "verification",
       "x-filesystem-access": "read-only for source; temporary build/test artifacts permitted",

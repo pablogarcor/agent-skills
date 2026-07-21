@@ -3,7 +3,7 @@ name: task-specification
 description: Define one implementation-ready, testable software task from a requested product change using the repository's documented domain model, decisions, and optional existing code. Use to clarify and document work before implementation. Do not use when relevant domain documentation is missing, for broad domain discovery, or to implement the task.
 license: MIT
 metadata:
-  x-skill-version: 1.2.0
+  x-skill-version: 1.2.1
   x-owner: pablogarcor
   x-workflow-stage: task-specification
   x-filesystem-access: workspace-write; task documents and proposed decision records only
@@ -33,7 +33,7 @@ Produce one focused task grounded in an existing domain model. Do not implement 
 3. If the relevant model is absent, contradictory, or too incomplete, stop. Do not draft the task or guess acceptance criteria. Tell the user to run `$domain-modeling` first and give a focused prompt, for example:
 
 ```text
-Use $domain-modeling to model <capability/context>, resolving <missing facts>, before specifying this task.
+Use $domain-modeling to model {capability/context}, resolving {missing facts}, before specifying this task.
 ```
 
 For purely technical, domain-neutral maintenance, use a technical planning skill instead.
@@ -46,7 +46,7 @@ For purely technical, domain-neutral maintenance, use a technical planning skill
 4. If the request changes domain meaning, rules, or boundaries, stop and require `$domain-modeling` to update/approve the model first.
 5. If a consequential technical choice is unresolved, compare viable options and create a `Proposed` ADR only after the user chooses; keep the task blocked until the decision is accepted.
 6. Define the smallest independently valuable and verifiable slice. If the request is too large, propose slices and specify only the selected one.
-7. Write `docs/tasks/TASK-<CTX>-NNN-short-title.md` using `assets/task-template.md`.
+7. Write `docs/tasks/TASK-{CTX}-NNN-short-title.md` using `assets/task-template.md`.
 8. Run the checks in `references/quality-check.md`. Mark `Ready` only when none fail.
 
 ## Guardrails

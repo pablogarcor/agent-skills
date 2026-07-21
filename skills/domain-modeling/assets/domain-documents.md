@@ -38,7 +38,7 @@ Source: ...
 Organize by bounded context:
 
 - Responsibility and owned information
-- Rules and invariants (`RULE-<CTX>-NNN`)
+- Rules and invariants (`RULE-{CTX}-NNN`)
 - Key concepts; entities/value objects when useful
 - Commands/actions and domain events when meaningful
 - Lifecycles and forbidden transitions

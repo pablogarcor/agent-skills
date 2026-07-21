@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1 - 2026-07-21
+
+- Replaced raw angle-bracket placeholders in Markdown templates with brace placeholders so analyzers do not treat them as HTML tags.
+- Bumped affected template-owning skills with PATCH versions and updated the root manifest.
+
 ## 1.3.0 - 2026-07-21
 
 - Added `security-review` for evidence-based review of risk-bearing changes.

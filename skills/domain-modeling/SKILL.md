@@ -3,7 +3,7 @@ name: domain-modeling
 description: Discover, validate, and document a software product domain with DDD using stakeholder interviews, existing documents, and optional code. Use for greenfield domain discovery or for reviewing/updating domain documentation. Do not use to specify implementation tasks or write production code.
 license: MIT
 metadata:
-  x-skill-version: 1.2.0
+  x-skill-version: 1.2.1
   x-owner: pablogarcor
   x-workflow-stage: domain-discovery
   x-filesystem-access: workspace-write; docs/domain and domain decision records only

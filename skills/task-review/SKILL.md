@@ -3,7 +3,7 @@ name: task-review
 description: Review a software implementation or diff against its Ready task, domain model, decisions, repository rules, and test obligations. Use for code review, pull-request review, or pre-merge risk assessment. Do not use to implement the task, redefine product behavior, or provide a style-only review.
 license: MIT
 metadata:
-  x-skill-version: 1.2.0
+  x-skill-version: 1.2.1
   x-owner: pablogarcor
   x-workflow-stage: review
   x-filesystem-access: read-only; do not modify repository files

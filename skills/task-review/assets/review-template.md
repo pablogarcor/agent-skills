@@ -1,23 +1,23 @@
-# Review — <task or change>
+# Review — {task or change}
 
 Verdict: Approve | Changes requested | Blocked
-Evidence run: <commands or none>
+Evidence run: {commands or none}
 
 ## Findings
 
-### <severity> — <concise title>
+### {severity} — {concise title}
 
-Location: `<file:line>`
-Requirement/rule: <task criterion, rule, DD, ADR, or contract>
-Impact: <user/system consequence>
-Evidence: <what proves the issue>
-Remediation: <direction, not a full rewrite>
+Location: `{file:line}`
+Requirement/rule: {task criterion, rule, DD, ADR, or contract}
+Impact: {user/system consequence}
+Evidence: {what proves the issue}
+Remediation: {direction, not a full rewrite}
 
 ## Test coverage
 
-- Covered: <criteria>
-- Missing/weak: <criteria and required test boundary>
+- Covered: {criteria}
+- Missing/weak: {criteria and required test boundary}
 
 ## Open questions
 
-- <only questions that affect correctness or merge readiness>
+- {only questions that affect correctness or merge readiness}

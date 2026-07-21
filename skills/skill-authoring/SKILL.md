@@ -3,7 +3,7 @@ name: skill-authoring
 description: Create one new Agent Skill for a concrete recurring workflow, including concise instructions, capability metadata, routing evals, validation, catalog updates, and optional packaging. Use when explicitly asked to add a new reusable skill. Do not use to edit an existing skill, perform the target workflow, or create overlapping skills.
 license: MIT
 metadata:
-  x-skill-version: 1.0.0
+  x-skill-version: 1.0.1
   x-owner: pablogarcor
   x-packs: "skill-development, complete"
   x-workflow-stage: skill-authoring
