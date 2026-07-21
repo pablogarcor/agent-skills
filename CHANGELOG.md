@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.2 - 2026-07-21
+
+- Updated `domain-modeling` so stakeholder questions are an explicit first-pass modeling step even when code and docs already exist.
+- Added a domain-modeling question-pass behavior eval and routing regression.
+
 ## 1.3.1 - 2026-07-21
 
 - Replaced raw angle-bracket placeholders in Markdown templates with brace placeholders so analyzers do not treat them as HTML tags.

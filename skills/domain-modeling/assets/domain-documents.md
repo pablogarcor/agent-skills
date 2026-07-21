@@ -47,6 +47,8 @@ Organize by bounded context:
 
 ## `open-questions.md`
 
+Use this for every unanswered question from the modeling question pass. Keep resolved questions out unless their answer is needed as source evidence elsewhere.
+
 ```markdown
 - [ ] Q-NNN — Concrete question
   - Why it matters: ...

@@ -6,6 +6,7 @@ implicit,Create concise verified AGENTS.md guidance for this repository.,project
 negative,Write a user-facing README for the product.,project-guidelines,false
 implicit,Interview me and model the domain; there is no code yet.,domain-modeling,true
 contextual,Review the code and ask stakeholders questions to document bounded contexts and business rules.,domain-modeling,true
+contextual,Model the domain from existing code and docs and ask questions before finalizing assumptions.,domain-modeling,true
 negative,Implement this already-approved task.,domain-modeling,false
 implicit,Document why Billing owns invoice status and the alternatives considered.,decision-record,true
 negative,Rename this local variable.,decision-record,false

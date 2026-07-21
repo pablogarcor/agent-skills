@@ -10,7 +10,7 @@ The order is guidance, not automatic chaining. Invoke only the skills needed for
 |---:|---|---|
 | 10 | `repo-understanding` | Existing repository: map structure, commands, interfaces, data, and tests. Skip for a code-free greenfield project. |
 | 20 | `project-guidelines` | Existing repository: create verified `AGENTS.md` guidance. Run after repository understanding or once the initial repository exists. |
-| 30 | `domain-modeling` | Model business meaning from interviews, documents, and optional code. Required before domain-bearing task specifications. |
+| 30 | `domain-modeling` | Model business meaning from stakeholder questions, documents, and optional code. Required before domain-bearing task specifications. |
 | 40 | `decision-record` | Cross-cutting: record consequential domain or architecture choices whenever they arise. |
 | 50 | `task-specification` | Feature/change path: produce one `Ready` task from the domain model. |
 | 50 | `bug-specification` | Bug path: produce one reproducible bug or investigation task. |
