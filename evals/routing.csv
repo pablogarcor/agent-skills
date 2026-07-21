@@ -1,0 +1,32 @@
+kind,prompt,expected_skill,should_trigger
+explicit,Use $repo-understanding to map this repository.,repo-understanding,true
+implicit,"Map the entry points, modules, commands, data stores, and test layout in this repo.",repo-understanding,true
+negative,Explain what Customer means in the business.,repo-understanding,false
+implicit,Create concise verified AGENTS.md guidance for this repository.,project-guidelines,true
+negative,Write a user-facing README for the product.,project-guidelines,false
+implicit,Interview me and model the domain; there is no code yet.,domain-modeling,true
+contextual,Review the code and ask stakeholders questions to document bounded contexts and business rules.,domain-modeling,true
+negative,Implement this already-approved task.,domain-modeling,false
+implicit,Document why Billing owns invoice status and the alternatives considered.,decision-record,true
+negative,Rename this local variable.,decision-record,false
+implicit,Turn this requested checkout change into one implementation-ready task.,task-specification,true
+negative,Define a task even though the domain behavior is unknown.,task-specification,false
+implicit,Turn this intermittent crash into a reproducible bug task with a regression-test requirement.,bug-specification,true
+negative,Fix this crash directly without a task.,bug-specification,false
+explicit,Implement $TASK-PAY-014 with all required tests.,task-implementation,true
+negative,Review TASK-PAY-014 without changing code.,task-implementation,false
+implicit,Extract this parser without changing behavior; protect it with characterization tests first.,safe-refactor,true
+negative,Add a new API behavior.,safe-refactor,false
+implicit,Review this diff against TASK-PAY-014 and report severity-ordered findings.,task-review,true
+negative,Apply all fixes immediately.,task-review,false
+implicit,Review this authentication and authorization diff for exploitable security weaknesses.,security-review,true
+contextual,"Assess this public file-upload endpoint for tenant isolation, validation, SSRF, and sensitive-data exposure.",security-review,true
+negative,Review this diff only for functional correctness and maintainability.,security-review,false
+implicit,Run the acceptance criteria and repository quality gates and provide pass/fail evidence.,task-verification,true
+negative,Implement missing tests during verification.,task-verification,false
+explicit,Use $skill-authoring to create one reusable release-notes skill.,skill-authoring,true
+implicit,Create a new reusable skill for release notes.,skill-authoring,false
+negative,Update the existing release-notes skill.,skill-authoring,false
+explicit,Use $skill-maintenance to fix a routing false positive in task-review.,skill-maintenance,true
+implicit,Improve this existing skill.,skill-maintenance,false
+negative,Create a new skill from this workflow.,skill-maintenance,false

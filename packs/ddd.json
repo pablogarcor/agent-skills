@@ -1,0 +1,9 @@
+{
+  "name": "ddd",
+  "description": "Discover and document the domain, record durable decisions, and specify implementation-ready work.",
+  "skills": [
+    "domain-modeling",
+    "decision-record",
+    "task-specification"
+  ]
+}

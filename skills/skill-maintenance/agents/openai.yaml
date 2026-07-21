@@ -1,0 +1,6 @@
+interface:
+  display_name: "Skill Maintenance"
+  short_description: "Safely update and version one existing Agent Skill"
+  default_prompt: "Use $skill-maintenance to update this skill for the stated issue with a minimal validated diff."
+policy:
+  allow_implicit_invocation: false

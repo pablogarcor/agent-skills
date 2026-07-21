@@ -1,0 +1,8 @@
+{
+  "name": "skill-development",
+  "description": "Create and safely maintain Agent Skills.",
+  "skills": [
+    "skill-authoring",
+    "skill-maintenance"
+  ]
+}

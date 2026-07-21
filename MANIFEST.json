@@ -1,0 +1,312 @@
+{
+  "bug-specification": {
+    "files": [
+      "SKILL.md",
+      "assets/bug-template.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.2.0",
+      "x-owner": "pablogarcor",
+      "x-workflow-stage": "bug-specification",
+      "x-filesystem-access": "workspace-write; bug task documents and sanitized evidence only",
+      "x-network-access": "optional-read-only; external evidence or official docs when necessary",
+      "x-command-execution": "optional; reproduction and repository inspection",
+      "x-user-interaction": "required when reproduction or expected behavior is unclear",
+      "x-production-code": "forbidden",
+      "x-prerequisites": "domain model when expected behavior depends on business rules",
+      "x-outputs": "docs/tasks/BUG-*.md",
+      "x-destructive-actions": "forbidden",
+      "x-packs": "delivery, project, complete",
+      "x-workflow-order": "50",
+      "x-workflow-branch": "bug"
+    }
+  },
+  "decision-record": {
+    "files": [
+      "SKILL.md",
+      "assets/architecture-decision-template.md",
+      "assets/domain-decision-template.md",
+      "references/record-threshold.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.2.0",
+      "x-owner": "pablogarcor",
+      "x-workflow-stage": "decision-management",
+      "x-filesystem-access": "workspace-write; DD/ADR records and focused indexes only",
+      "x-network-access": "optional-read-only; evidence and official documentation only",
+      "x-command-execution": "optional; repository and history inspection only",
+      "x-user-interaction": "required for acceptance or rejection",
+      "x-production-code": "forbidden",
+      "x-prerequisites": "decision context, viable alternatives, and responsible authority",
+      "x-outputs": "docs/domain/decisions/DD-*.md or docs/architecture/decisions/ADR-*.md",
+      "x-destructive-actions": "forbidden; supersede instead of rewriting history",
+      "x-packs": "ddd, delivery, project, complete",
+      "x-workflow-order": "40",
+      "x-workflow-branch": "cross-cutting"
+    }
+  },
+  "domain-modeling": {
+    "files": [
+      "SKILL.md",
+      "assets/domain-documents.md",
+      "references/decisions.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.2.0",
+      "x-owner": "pablogarcor",
+      "x-workflow-stage": "domain-discovery",
+      "x-filesystem-access": "workspace-write; docs/domain and domain decision records only",
+      "x-network-access": "optional-read-only; authoritative external sources only when useful",
+      "x-command-execution": "optional; repository inspection only",
+      "x-user-interaction": "required for interviews and material ambiguities",
+      "x-production-code": "forbidden",
+      "x-prerequisites": "none; code is optional",
+      "x-outputs": "docs/domain/*.md and docs/domain/decisions/DD-*.md",
+      "x-destructive-actions": "forbidden",
+      "x-packs": "ddd, project, complete",
+      "x-workflow-order": "30",
+      "x-workflow-branch": "domain"
+    }
+  },
+  "project-guidelines": {
+    "files": [
+      "SKILL.md",
+      "assets/agents-template.md",
+      "references/nesting.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.2.0",
+      "x-owner": "pablogarcor",
+      "x-workflow-stage": "repository-guidance",
+      "x-filesystem-access": "workspace-write; AGENTS.md files only",
+      "x-network-access": "none by default",
+      "x-command-execution": "required; inspect and validate repository commands",
+      "x-user-interaction": "optional; required for policies not derivable from evidence",
+      "x-production-code": "forbidden",
+      "x-prerequisites": "repository read access",
+      "x-outputs": "root or scoped AGENTS.md",
+      "x-destructive-actions": "forbidden",
+      "x-packs": "delivery, project, complete",
+      "x-workflow-order": "20",
+      "x-workflow-branch": "setup"
+    }
+  },
+  "repo-understanding": {
+    "files": [
+      "SKILL.md",
+      "assets/repository-map-template.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.2.0",
+      "x-owner": "pablogarcor",
+      "x-workflow-stage": "repository-discovery",
+      "x-filesystem-access": "workspace-write; repository map documentation only",
+      "x-network-access": "none by default",
+      "x-command-execution": "required; read-only repository inspection",
+      "x-user-interaction": "optional; ask only for unresolved repository facts",
+      "x-production-code": "forbidden",
+      "x-prerequisites": "repository read access",
+      "x-outputs": "docs/engineering/repository-map.md",
+      "x-destructive-actions": "forbidden",
+      "x-packs": "delivery, project, complete",
+      "x-workflow-order": "10",
+      "x-workflow-branch": "setup"
+    }
+  },
+  "safe-refactor": {
+    "files": [
+      "SKILL.md",
+      "references/characterization-tests.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.2.0",
+      "x-owner": "pablogarcor",
+      "x-workflow-stage": "behavior-preserving-refactor",
+      "x-filesystem-access": "workspace-write; code and tests inside the declared refactor boundary",
+      "x-network-access": "optional; official docs or dependency metadata only when necessary",
+      "x-command-execution": "required; baseline, characterization tests, and project quality gates",
+      "x-user-interaction": "required if observable behavior or refactor boundary is unclear",
+      "x-production-code": "allowed; observable behavior changes are forbidden",
+      "x-prerequisites": "defined boundary, preserved behavior, and runnable baseline checks",
+      "x-outputs": "refactored code, characterization tests where needed, and comparison evidence",
+      "x-destructive-actions": "forbidden",
+      "x-packs": "delivery, project, complete",
+      "x-workflow-order": "60",
+      "x-workflow-branch": "refactor"
+    }
+  },
+  "security-review": {
+    "files": [
+      "SKILL.md",
+      "assets/security-review-template.md",
+      "references/risk-areas.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.0.0",
+      "x-owner": "pablogarcor",
+      "x-workflow-stage": "security-review",
+      "x-filesystem-access": "read-only; do not modify repository files or persist sensitive evidence",
+      "x-network-access": "optional-read-only; official documentation and authoritative advisories only when material",
+      "x-command-execution": "optional; focused non-destructive security checks and tests",
+      "x-user-interaction": "optional; required when trust boundaries, data sensitivity, or intended permissions are unclear",
+      "x-production-code": "forbidden",
+      "x-prerequisites": "candidate task or implementation plus sufficient domain and architecture context for affected trust boundaries",
+      "x-outputs": "severity-ordered security findings, review verdict, and residual risks",
+      "x-destructive-actions": "forbidden",
+      "x-packs": "delivery, project, complete",
+      "x-workflow-order": "75",
+      "x-workflow-branch": "security"
+    }
+  },
+  "skill-authoring": {
+    "files": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "assets/skill-template.md",
+      "references/authoring-checklist.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.0.0",
+      "x-owner": "pablogarcor",
+      "x-packs": "skill-development, complete",
+      "x-workflow-stage": "skill-authoring",
+      "x-workflow-order": "10",
+      "x-workflow-branch": "meta",
+      "x-filesystem-access": "workspace-write; one new skill plus related catalog, eval, manifest, and package files",
+      "x-network-access": "optional-read-only; current official Agent Skills or client documentation when material",
+      "x-command-execution": "required; validation, eval, and packaging commands only",
+      "x-user-interaction": "required when triggers, outputs, side effects, or examples are missing",
+      "x-production-code": "forbidden",
+      "x-prerequisites": "a concrete recurring workflow, two positive examples, and one adjacent non-trigger",
+      "x-outputs": "one self-contained skill, routing evals, validation evidence, and catalog updates",
+      "x-destructive-actions": "forbidden"
+    }
+  },
+  "skill-maintenance": {
+    "files": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "assets/change-report.md",
+      "references/versioning.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.0.0",
+      "x-owner": "pablogarcor",
+      "x-packs": "skill-development, complete",
+      "x-workflow-stage": "skill-maintenance",
+      "x-workflow-order": "20",
+      "x-workflow-branch": "meta",
+      "x-filesystem-access": "workspace-write; one target skill plus related eval, catalog, manifest, changelog, and package files",
+      "x-network-access": "optional-read-only; current official standards or dependency documentation when material",
+      "x-command-execution": "required; baseline, validation, eval, diff, and packaging commands",
+      "x-user-interaction": "required for contract-breaking changes or unclear intended behavior",
+      "x-production-code": "forbidden",
+      "x-prerequisites": "one existing skill and a concrete reason for change",
+      "x-outputs": "minimal versioned skill update, regression evals, evidence, and changelog entry",
+      "x-destructive-actions": "forbidden; preserve history and compatibility unless explicitly approved"
+    }
+  },
+  "task-implementation": {
+    "files": [
+      "SKILL.md",
+      "references/completion-check.md",
+      "references/test-strategy.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.2.0",
+      "x-owner": "pablogarcor",
+      "x-workflow-stage": "implementation",
+      "x-filesystem-access": "workspace-write; production code, tests, docs, schemas, and migrations in task scope",
+      "x-network-access": "optional; official docs or dependency resolution when task-relevant",
+      "x-command-execution": "required; build, test, lint, type, migration, and repository tooling",
+      "x-user-interaction": "required only when blocked by missing or conflicting decisions",
+      "x-production-code": "allowed within one Ready task",
+      "x-prerequisites": "one task with Status: Ready and sufficient domain/decision context",
+      "x-outputs": "implemented task, tests, supporting artifacts, and verification evidence",
+      "x-destructive-actions": "forbidden unless explicitly required and safely authorized by the task",
+      "x-packs": "delivery, project, complete",
+      "x-workflow-order": "60",
+      "x-workflow-branch": "feature-or-bug"
+    }
+  },
+  "task-review": {
+    "files": [
+      "SKILL.md",
+      "assets/review-template.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.2.0",
+      "x-owner": "pablogarcor",
+      "x-workflow-stage": "review",
+      "x-filesystem-access": "read-only; do not modify repository files",
+      "x-network-access": "optional-read-only; authoritative references only when material",
+      "x-command-execution": "optional; focused checks and static inspection",
+      "x-user-interaction": "optional; required only for missing requirements or evidence",
+      "x-production-code": "forbidden",
+      "x-prerequisites": "candidate implementation plus task or stated review contract",
+      "x-outputs": "severity-ordered findings and review verdict",
+      "x-destructive-actions": "forbidden",
+      "x-packs": "delivery, project, complete",
+      "x-workflow-order": "70",
+      "x-workflow-branch": "review"
+    }
+  },
+  "task-specification": {
+    "files": [
+      "SKILL.md",
+      "assets/task-template.md",
+      "references/quality-check.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.2.0",
+      "x-owner": "pablogarcor",
+      "x-workflow-stage": "task-specification",
+      "x-filesystem-access": "workspace-write; task documents and proposed decision records only",
+      "x-network-access": "optional-read-only; authoritative technical sources when necessary",
+      "x-command-execution": "optional; repository inspection only",
+      "x-user-interaction": "required when behavior, scope, or validation is ambiguous",
+      "x-production-code": "forbidden",
+      "x-prerequisites": "sufficient relevant domain model; accepted decisions where required",
+      "x-outputs": "docs/tasks/TASK-*.md",
+      "x-destructive-actions": "forbidden",
+      "x-packs": "ddd, project, complete",
+      "x-workflow-order": "50",
+      "x-workflow-branch": "feature"
+    }
+  },
+  "task-verification": {
+    "files": [
+      "SKILL.md",
+      "assets/verification-template.md"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.2.0",
+      "x-owner": "pablogarcor",
+      "x-workflow-stage": "verification",
+      "x-filesystem-access": "read-only for source; temporary build/test artifacts permitted",
+      "x-network-access": "optional; only when repository-defined verification requires it",
+      "x-command-execution": "required; acceptance scenarios and repository quality gates",
+      "x-user-interaction": "optional; required only for environment or requirement blockers",
+      "x-production-code": "forbidden",
+      "x-prerequisites": "task specification and candidate implementation",
+      "x-outputs": "auditable Passed, Failed, or Blocked verification evidence",
+      "x-destructive-actions": "forbidden",
+      "x-packs": "delivery, project, complete",
+      "x-workflow-order": "80",
+      "x-workflow-branch": "verification"
+    }
+  }
+}
