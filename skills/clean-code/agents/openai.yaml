@@ -1,0 +1,6 @@
+interface:
+  display_name: "Clean Code"
+  short_description: "Apply clean-code guardrails whenever agents write code"
+  default_prompt: "Use $clean-code while generating or modifying this code."
+policy:
+  allow_implicit_invocation: true

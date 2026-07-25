@@ -14,6 +14,16 @@ implicit,Turn this requested checkout change into one implementation-ready task.
 negative,Define a task even though the domain behavior is unknown.,task-specification,false
 implicit,Turn this intermittent crash into a reproducible bug task with a regression-test requirement.,bug-specification,true
 negative,Fix this crash directly without a task.,bug-specification,false
+explicit,Use $clean-code while generating this typed parser and its tests.,clean-code,true
+implicit,"Implement this approved endpoint, including handwritten production code and tests.",clean-code,true
+implicit,Add isolated tests for this handwritten parser using a named fake filesystem.,clean-code,true
+implicit,Generate a typed greenfield CLI utility with tests; no repository exists yet.,clean-code,true
+contextual,Use $task-implementation to add the approved payment retry behavior and regression tests.,clean-code,true
+contextual,Use $safe-refactor to extract this parser without changing observable behavior.,clean-code,true
+negative,Review this existing diff for maintainability without changing code.,clean-code,false
+negative,Explain what this function does without editing or generating code.,clean-code,false
+negative,Update only the README and changelog for this release.,clean-code,false
+negative,Regenerate the vendor-owned API client without hand-editing generated files.,clean-code,false
 explicit,Implement $TASK-PAY-014 with all required tests.,task-implementation,true
 negative,Review TASK-PAY-014 without changing code.,task-implementation,false
 implicit,Extract this parser without changing behavior; protect it with characterization tests first.,safe-refactor,true

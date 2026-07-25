@@ -1,6 +1,6 @@
 # Agent Skills
 
-Thirteen focused, language-agnostic Agent Skills for domain discovery, task delivery, and skill development. Skills use concise `SKILL.md` instructions with progressive disclosure through `references/` and `assets/`.
+Fourteen focused, language-agnostic Agent Skills for domain discovery, task delivery, and skill development. Skills use concise `SKILL.md` instructions with progressive disclosure through `references/` and `assets/`.
 
 ## Recommended project workflow
 
@@ -14,6 +14,7 @@ The order is guidance, not automatic chaining. Invoke only the skills needed for
 | 40 | `decision-record` | Cross-cutting: record consequential domain or architecture choices whenever they arise. |
 | 50 | `task-specification` | Feature/change path: produce one `Ready` task from the domain model. |
 | 50 | `bug-specification` | Bug path: produce one reproducible bug or investigation task. |
+| 60 | `clean-code` | Cross-cutting companion: apply clean-code guardrails whenever an agent generates or modifies code. |
 | 60 | `task-implementation` | Implement one `Ready` feature or bug task with appropriate tests and supporting artifacts. |
 | 60 | `safe-refactor` | Alternative refactor path: change structure while preserving observable behavior. |
 | 70 | `task-review` | Review the candidate implementation against the task, domain, decisions, and tests. |
@@ -50,15 +51,17 @@ safe-refactor → task-review → security-review when risk-bearing → task-ver
 
 If business behavior is missing or contradictory, return to `domain-modeling`. If a durable choice is unresolved, use `decision-record` before continuing.
 
+`clean-code` is configured for implicit selection alongside authorized code-writing workflows; it is not a separate user-facing lifecycle step and grants no additional scope. Native invocation policy makes it eligible rather than enforcing mandatory chaining, and explicit `$clean-code` invocation remains available.
+
 Security review is risk-based rather than mandatory for every trivial change. Use it for identity, permissions, multitenancy, sensitive data, untrusted input, public interfaces, files or URLs, secrets, dependencies, payments, or command execution. It complements rather than replaces `task-review`.
 
 ## Packs
 
 - **`ddd`**: `domain-modeling`, `decision-record`, `task-specification`.
-- **`delivery`**: repository setup, bug delivery, implementation, refactoring, functional review, security review, and verification; includes `decision-record` for technical choices.
-- **`project`**: all eleven project-lifecycle skills, excluding the meta-skills.
+- **`delivery`**: repository setup, bug delivery, implementation and refactoring with clean-code guidance, functional review, security review, and verification; includes `decision-record` for technical choices.
+- **`project`**: all twelve project-lifecycle skills, excluding the meta-skills.
 - **`skill-development`**: `skill-authoring`, `skill-maintenance`.
-- **`complete`**: all thirteen skills.
+- **`complete`**: all fourteen skills.
 
 Pack definitions live in `packs/*.json`. Install only the packs needed; Codex initially considers skill names and descriptions under a bounded context budget, so smaller installed sets improve discoverability.
 

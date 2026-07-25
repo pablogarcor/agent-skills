@@ -1,6 +1,6 @@
 {
   "name": "project",
-  "description": "Complete project lifecycle from repository/domain understanding through functional, security, and independent verification.",
+  "description": "Complete project lifecycle from repository/domain understanding through clean-code-guided delivery, functional review, security review, and independent verification.",
   "skills": [
     "repo-understanding",
     "project-guidelines",
@@ -8,6 +8,7 @@
     "decision-record",
     "task-specification",
     "bug-specification",
+    "clean-code",
     "task-implementation",
     "safe-refactor",
     "task-review",

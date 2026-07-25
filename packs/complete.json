@@ -1,6 +1,6 @@
 {
   "name": "complete",
-  "description": "All project-lifecycle, security-review, and skill-development skills.",
+  "description": "All project-lifecycle, clean-code, security-review, and skill-development skills.",
   "skills": [
     "repo-understanding",
     "project-guidelines",
@@ -8,6 +8,7 @@
     "decision-record",
     "task-specification",
     "bug-specification",
+    "clean-code",
     "task-implementation",
     "safe-refactor",
     "task-review",

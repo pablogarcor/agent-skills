@@ -1,11 +1,12 @@
 {
   "name": "delivery",
-  "description": "Understand a repository and deliver, review, security-review, and verify bugs, implementations, and safe refactors.",
+  "description": "Understand a repository and deliver bugs, implementations, and safe refactors with clean-code guidance, functional review, security review, and verification.",
   "skills": [
     "repo-understanding",
     "project-guidelines",
     "decision-record",
     "bug-specification",
+    "clean-code",
     "task-implementation",
     "safe-refactor",
     "task-review",

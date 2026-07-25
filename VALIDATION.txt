@@ -1,1 +1,1 @@
-Validated 13 skills: frontmatter, metadata, names, and referenced paths.
+Validated 14 skills: frontmatter, metadata, names, and referenced paths.

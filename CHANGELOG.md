@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.0 - 2026-07-25
+
+- Added `clean-code` as an agent-facing, implicitly eligible cross-cutting guardrail whenever agents generate or modify code; explicit invocation remains available.
+- Added clean-code behavior and routing evals and updated the `delivery`, `project`, and `complete` packs, capabilities, catalog, and manifests.
+
 ## 1.3.2 - 2026-07-21
 
 - Updated `domain-modeling` so stakeholder questions are an explicit first-pass modeling step even when code and docs already exist.

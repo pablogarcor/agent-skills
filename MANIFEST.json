@@ -22,6 +22,29 @@
       "x-workflow-branch": "bug"
     }
   },
+  "clean-code": {
+    "files": [
+      "SKILL.md",
+      "agents/openai.yaml"
+    ],
+    "license": "MIT",
+    "metadata": {
+      "x-skill-version": "1.0.0",
+      "x-owner": "pablogarcor",
+      "x-packs": "delivery, project, complete",
+      "x-workflow-stage": "code-generation-guardrail",
+      "x-workflow-order": "60",
+      "x-workflow-branch": "cross-cutting-code",
+      "x-filesystem-access": "inherits the invoking coding task; grants no additional write scope",
+      "x-network-access": "none added; inherits only access already authorized by the invoking coding task",
+      "x-command-execution": "required when runnable; formatter, targeted tests, and one full-suite command",
+      "x-user-interaction": "none by default; required only for conflicting rules or an undiscoverable test command",
+      "x-production-code": "allowed only within the invoking task scope",
+      "x-prerequisites": "an authorized code-writing request; repository guidance when available",
+      "x-outputs": "clean code, required tests, a compliance summary, and formatter and test evidence",
+      "x-destructive-actions": "forbidden; this skill grants no destructive authority"
+    }
+  },
   "decision-record": {
     "files": [
       "SKILL.md",
